@@ -12,6 +12,10 @@ package binaryclock
 //
 // TODO
 func Unary(n int) string {
+	// Hinweis:
+	// Beginnen Sie mit einem leeren String und hängen Sie
+	// in einer Schleife `n`-mal einen Stern an.
+
 	return ""
 }
 
@@ -23,6 +27,12 @@ func Unary(n int) string {
 //
 // TODO
 func Binary(n, width int) string {
+	// Hinweis:
+	// Die letzte Stelle von `n` im Binärsystem ist der Rest der Division
+	// durch `2`, also `n % 2`. Nach `n = n / 2` ist die vorletzte Stelle
+	// die letzte. Die Stellen entstehen so von hinten nach vorne;
+	// hängen Sie jede neue Stelle deshalb vorne an.
+
 	return ""
 }
 
@@ -33,5 +43,9 @@ func Binary(n, width int) string {
 //
 // TODO
 func Clock(hour, minute, second int) string {
+	// Hinweis:
+	// Mit sechs Stellen lassen sich alle Zahlen von `0` bis `63` darstellen,
+	// das reicht für Stunden, Minuten und Sekunden.
+
 	return ""
 }

@@ -11,6 +11,10 @@ package binaryclock
 //
 // TODO
 func BCD(n int) string {
+	// Hinweis:
+	// Die Zehnerziffer ist `n / 10`, die Einerziffer `n % 10`.
+	// Für die Binärdarstellung gibt es schon eine Funktion.
+
 	return ""
 }
 
@@ -20,5 +24,10 @@ func BCD(n int) string {
 //
 // TODO
 func Value(pattern string) int {
+	// Hinweis:
+	// `strings.Split(pattern, "")` zerlegt den String in einzelne Zeichen.
+	// Gehen Sie die Stellen von links nach rechts durch: Jede weitere
+	// Stelle verdoppelt den bisherigen Wert, ein Stern zählt eins dazu.
+
 	return 0
 }

@@ -8,4 +8,9 @@ package main
 //
 // TODO
 func main() {
+	// Hinweis:
+	// `now := time.Now()` liefert den aktuellen Zeitpunkt. Mit `now.Hour()`,
+	// `now.Minute()` und `now.Second()` werden daraus Stunde, Minute
+	// und Sekunde abgefragt. Mit `%02d` gibt `fmt.Printf` eine Zahl
+	// zweistellig aus, bei Bedarf mit einer Null davor.
 }
